@@ -1,0 +1,1137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessGuard | Database Access Governance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">AG</div>
+            <div>
+                <h2>AccessGuard</h2>
+                <p>Access Governance</p>
+            </div>
+        </div>
+
+        <p class="nav-label">WORKSPACE</p>
+
+        <nav class="navigation">
+
+            <button class="nav-link active" data-page="dashboard">
+                Dashboard
+            </button>
+
+            <button class="nav-link" data-page="explorer">
+                Access Explorer
+            </button>
+
+            <button class="nav-link" data-page="requests">
+                Access Requests
+            </button>
+
+            <button class="nav-link" data-page="temporary">
+                Temporary Access
+            </button>
+
+            <button class="nav-link" data-page="risks">
+                Risk Centre
+            </button>
+
+            <button class="nav-link" data-page="audit">
+                Audit Trail
+            </button>
+
+            <button class="nav-link" data-page="emergency">
+                Emergency Access
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="avatar">M</div>
+            <div>
+                <strong>Meera</strong>
+                <p>Administrator</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main application -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <span class="breadcrumb">
+                    Workspace / Access Governance
+                </span>
+            </div>
+
+            <div class="organisation">
+                Northstar Retail
+            </div>
+
+        </header>
+
+        <!-- Dashboard page -->
+        <section id="dashboard" class="page active-page">
+
+            <div class="page-heading">
+                <span class="eyebrow">SECURITY WORKSPACE</span>
+                <h1>Access Overview</h1>
+                <p>
+                    Monitor and govern access across your database estate.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <p>Total Employees</p>
+                    <h2>5</h2>
+                    <span class="muted">Registered employees</span>
+                </article>
+
+                <article class="stat-card">
+                    <p>Databases</p>
+                    <h2>3</h2>
+                    <span class="muted">Managed database estate</span>
+                </article>
+
+                <article class="stat-card">
+                    <p>Pending Requests</p>
+                    <h2 class="warning-text">1</h2>
+                    <span class="muted">Awaiting approval</span>
+                </article>
+
+                <article class="stat-card">
+                    <p>Access Risks</p>
+                    <h2 class="danger-text">3</h2>
+                    <span class="muted">Require investigation</span>
+                </article>
+
+            </div>
+
+            <div class="dashboard-grid">
+
+                <!-- Security alerts -->
+                <article class="panel">
+
+                    <div class="panel-heading">
+                        <h2>Security Alerts</h2>
+                        <p>Potentially risky access across the organisation.</p>
+                    </div>
+
+                    <div class="alert-row">
+                        <div>
+                            <h3>Excessive permissions</h3>
+                            <p>Aisha · AnalyticsDB</p>
+                        </div>
+                        <span class="badge high">High</span>
+                    </div>
+
+                    <div class="alert-row">
+                        <div>
+                            <h3>Dormant account</h3>
+                            <p>legacy_service</p>
+                        </div>
+                        <span class="badge medium">Medium</span>
+                    </div>
+
+                    <div class="alert-row">
+                        <div>
+                            <h3>Shared credentials</h3>
+                            <p>support_shared</p>
+                        </div>
+                        <span class="badge medium">Medium</span>
+                    </div>
+
+                    <button class="secondary-button" data-page="risks">
+                        View all risks
+                    </button>
+
+                </article>
+
+                <!-- Database estate -->
+                <article class="panel">
+
+                    <div class="panel-heading">
+                        <h2>Database Estate</h2>
+                        <p>Database inventory and visibility status.</p>
+                    </div>
+
+                    <div class="database-row">
+                        <div>
+                            <h3>CustomerDB</h3>
+                            <p>PostgreSQL</p>
+                        </div>
+                        <span class="badge verified">Verified</span>
+                    </div>
+
+                    <div class="database-row">
+                        <div>
+                            <h3>OrdersDB</h3>
+                            <p>MySQL</p>
+                        </div>
+                        <span class="badge verified">Verified</span>
+                    </div>
+
+                    <div class="database-row">
+                        <div>
+                            <h3>AnalyticsDB</h3>
+                            <p>SQL Server</p>
+                        </div>
+                        <span class="badge medium">Partial coverage</span>
+                    </div>
+
+                    <button class="secondary-button" data-page="explorer">
+                        Explore database access
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- Recent activity -->
+            <article class="panel activity-panel">
+
+                <div class="panel-heading">
+                    <h2>Recent Activity</h2>
+                    <p>Latest sample access governance events.</p>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Event</th>
+                                <th>User</th>
+                                <th>Database</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Access requested</td>
+                                <td>Aisha</td>
+                                <td>OrdersDB</td>
+                                <td>
+                                    <span class="badge medium">Pending</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Temporary access granted</td>
+                                <td>Rohan</td>
+                                <td>CustomerDB</td>
+                                <td>
+                                    <span class="badge verified">Approved</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Temporary access expired</td>
+                                <td>Kabir</td>
+                                <td>OrdersDB</td>
+                                <td>
+                                    <span class="badge neutral">Expired</span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Access Explorer page -->
+        
+<section id="explorer" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">ACCESS INTELLIGENCE</span>
+        <h1>Access Explorer</h1>
+        <p>
+            Discover who can access your databases,
+            what they can do and why.
+        </p>
+    </div>
+
+    <article class="panel explorer-controls">
+
+        <div class="panel-heading">
+            <h2>Explore Database Access</h2>
+            <p>Select an account or database to investigate.</p>
+        </div>
+
+        <div class="view-switch">
+
+            <button
+                id="employee-view"
+                class="view-button selected"
+                type="button">
+                By Account
+            </button>
+
+            <button
+                id="database-view"
+                class="view-button"
+                type="button">
+                By Database
+            </button>
+
+        </div>
+
+        <div class="form-group">
+            <label id="explorer-label" for="explorer-select">
+                Select an account
+            </label>
+
+            <select id="explorer-select"></select>
+        </div>
+
+    </article>
+
+    <!-- Selected account or database summary -->
+    <article class="panel explorer-summary"
+             id="explorer-summary">
+    </article>
+
+    <!-- Incomplete coverage warning -->
+    <div id="coverage-warning"
+         class="coverage-warning"
+         hidden>
+    </div>
+
+    <!-- Effective permissions table -->
+    <article class="panel">
+
+        <div class="panel-heading">
+            <h2>Effective Permissions</h2>
+            <p>
+                Combined access from direct grants,
+                roles, groups and temporary permissions.
+            </p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th id="entity-column">Database</th>
+                        <th>Object</th>
+                        <th>Permission</th>
+                        <th>What this allows</th>
+                        <th>Source</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+
+                <tbody id="permissions-body"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+    <!-- Permission Trace -->
+    <article class="panel trace-panel"
+             id="permission-trace"
+             hidden>
+
+        <div class="trace-heading">
+            <div>
+                <span class="eyebrow">ACCESS EXPLAINABILITY</span>
+                <h2>Permission Trace</h2>
+                <p class="muted">
+                    Understand exactly how access was obtained.
+                </p>
+            </div>
+
+            <button id="close-trace"
+                    class="close-button"
+                    type="button">
+                Close
+            </button>
+        </div>
+
+        <div id="trace-content"></div>
+
+    </article>
+
+</section>
+
+
+        <!-- Access Requests page -->
+       
+<section id="requests" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">ACCESS MANAGEMENT</span>
+        <h1>Access Requests</h1>
+        <p>Request, review and approve database permissions.</p>
+    </div>
+
+    <!-- Prototype role explanation -->
+    <div class="info-banner">
+        Demo mode: You can simulate both the employee
+        and administrator workflows. Real authentication
+        is not implemented.
+    </div>
+
+    <!-- Request form -->
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>New Access Request</h2>
+            <p>Specify the minimum access required for your task.</p>
+        </div>
+
+        <form id="access-request-form">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="request-employee">
+                        Requesting employee
+                    </label>
+                    <select id="request-employee" required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="request-database">
+                        Database
+                    </label>
+                    <select id="request-database" required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="request-object">
+                        Database object
+                    </label>
+                    <select id="request-object" required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="request-permission">
+                        Required permission
+                    </label>
+
+                    <select id="request-permission" required>
+                        <option value="SELECT">SELECT — Read</option>
+                        <option value="INSERT">INSERT — Add</option>
+                        <option value="UPDATE">UPDATE — Modify</option>
+                        <option value="DELETE">DELETE — Remove</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="request-duration">
+                        Access duration
+                    </label>
+
+                    <select id="request-duration" required>
+                        <option value="1">1 minute — Demo</option>
+                        <option value="15">15 minutes</option>
+                        <option value="30">30 minutes</option>
+                        <option value="60">1 hour</option>
+                        <option value="120" selected>2 hours</option>
+                        <option value="1440">24 hours</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group reason-group">
+
+                <label for="request-reason">
+                    Business justification
+                </label>
+
+                <textarea
+                    id="request-reason"
+                    rows="4"
+                    minlength="10"
+                    maxlength="500"
+                    placeholder="Explain why you need this access..."
+                    required></textarea>
+
+            </div>
+
+            <button class="primary-button" type="submit">
+                Submit Access Request
+            </button>
+
+            <p id="request-feedback"
+               class="feedback-message"
+               role="status"></p>
+
+        </form>
+
+    </article>
+
+    <!-- Administrator approval queue -->
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Approval Queue</h2>
+            <p>
+                Reviewing administrator: Meera
+            </p>
+        </div>
+
+        <div id="approval-queue"></div>
+
+    </article>
+
+    <!-- Request history -->
+    <article class="panel">
+
+        <div class="panel-heading">
+            <h2>Request History</h2>
+            <p>Previously submitted access requests.</p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Request ID</th>
+                        <th>Employee</th>
+                        <th>Database</th>
+                        <th>Permission</th>
+                        <th>Duration</th>
+                        <th>Status</th>
+                        <th>Reviewed by</th>
+                    </tr>
+                </thead>
+
+                <tbody id="request-history"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+        <!-- Temporary Access page -->
+      
+<section id="temporary" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">JUST-IN-TIME ACCESS</span>
+        <h1>Temporary Access</h1>
+        <p>Monitor time-limited database permissions.</p>
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <p>Active Grants</p>
+            <h2 id="active-grant-count">0</h2>
+            <span class="muted">Currently available</span>
+        </article>
+
+        <article class="stat-card">
+            <p>Expiring Soon</p>
+            <h2 id="expiring-grant-count"
+                class="warning-text">0</h2>
+            <span class="muted">Require attention</span>
+        </article>
+
+        <article class="stat-card">
+            <p>Expired Grants</p>
+            <h2 id="expired-grant-count">0</h2>
+            <span class="muted">Temporary access ended</span>
+        </article>
+
+    </div>
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Active Temporary Permissions</h2>
+            <p>
+                Access automatically becomes ineffective
+                when its approved duration ends.
+            </p>
+        </div>
+
+        <div id="active-grants"></div>
+
+    </article>
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Access Notifications</h2>
+            <p>Upcoming expiry and access status updates.</p>
+        </div>
+
+        <div id="access-notifications"
+             aria-live="polite"></div>
+
+    </article>
+
+    <article class="panel">
+
+        <div class="panel-heading">
+            <h2>Expired Access History</h2>
+            <p>Temporary permissions that are no longer active.</p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee</th>
+                        <th>Database</th>
+                        <th>Permission</th>
+                        <th>Expired at</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expired-grants"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+        <!-- Risk Centre page -->
+       
+<section id="risks" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">SECURITY INTELLIGENCE</span>
+        <h1>Risk Centre</h1>
+        <p>
+            Identify, investigate and resolve risky
+            database access across your organisation.
+        </p>
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <p>Open Risks</p>
+            <h2 id="open-risk-count" class="danger-text">0</h2>
+            <span class="muted">Require investigation</span>
+        </article>
+
+        <article class="stat-card">
+            <p>High Severity</p>
+            <h2 id="high-risk-count" class="warning-text">0</h2>
+            <span class="muted">Priority security concerns</span>
+        </article>
+
+        <article class="stat-card">
+            <p>Resolved Risks</p>
+            <h2 id="resolved-risk-count">0</h2>
+            <span class="muted">Remediation completed</span>
+        </article>
+
+    </div>
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Access Risk Register</h2>
+            <p>Review identified security concerns.</p>
+        </div>
+
+        <div class="form-group filter-control">
+
+            <label for="risk-filter">Filter risks</label>
+
+            <select id="risk-filter">
+                <option value="All">All risks</option>
+                <option value="Open">Open risks</option>
+                <option value="Resolved">Resolved risks</option>
+            </select>
+
+        </div>
+
+        <div id="risk-list"></div>
+
+    </article>
+
+    <article class="panel investigation-panel"
+             id="risk-investigation"
+             hidden>
+
+        <div class="trace-heading">
+
+            <div>
+                <span class="eyebrow">RISK INVESTIGATION</span>
+                <h2>Investigate Access Risk</h2>
+            </div>
+
+            <button id="close-investigation"
+                    class="close-button">
+                Close
+            </button>
+
+        </div>
+
+        <div id="investigation-content"></div>
+
+    </article>
+
+</section>
+
+
+        <!-- Audit Trail page -->
+      
+<section id="audit" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">COMPLIANCE AND ACCOUNTABILITY</span>
+        <h1>Audit Trail</h1>
+        <p>
+            Review and export evidence of database
+            access management decisions.
+        </p>
+    </div>
+
+    <div class="info-banner">
+        This audit trail records simulated governance
+        events. It is designed for demonstration and
+        is not a tamper-resistant production audit log.
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <p>Total Events</p>
+            <h2 id="audit-total-count">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Temporary Grants</p>
+            <h2 id="audit-grant-count">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Risk Resolutions</p>
+            <h2 id="audit-resolution-count">0</h2>
+        </article>
+
+    </div>
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Search Audit Records</h2>
+            <p>Find relevant evidence using the filters below.</p>
+        </div>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+
+                <label for="audit-search">Search</label>
+
+                <input id="audit-search"
+                       type="search"
+                       placeholder="Employee, action, database...">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="audit-event-filter">
+                    Event type
+                </label>
+
+                <select id="audit-event-filter">
+                    <option value="All">All events</option>
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="audit-database-filter">
+                    Database
+                </label>
+
+                <select id="audit-database-filter">
+                    <option value="All">All databases</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="decision-actions">
+
+            <button id="export-audit"
+                    class="primary-button">
+                Export CSV
+            </button>
+
+            <button id="clear-audit-filters"
+                    class="close-button">
+                Clear Filters
+            </button>
+
+        </div>
+
+        <p id="audit-result-count"
+           class="muted audit-result-count"></p>
+
+    </article>
+
+    <article class="panel">
+
+        <div class="panel-heading">
+            <h2>Governance Events</h2>
+            <p>Access decisions and security actions.</p>
+        </div>
+
+        <div class="table-container">
+
+            <table class="audit-table">
+
+                <thead>
+                    <tr>
+                        <th>Date and Time</th>
+                        <th>Event</th>
+                        <th>Performed By</th>
+                        <th>Affected Account</th>
+                        <th>Database / Object</th>
+                        <th>Permission</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+
+                <tbody id="audit-body"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+        <!-- Emergency Access page -->
+        
+<section id="emergency" class="page">
+
+    <div class="page-heading">
+        <span class="eyebrow">INCIDENT RESPONSE</span>
+        <h1>Emergency Access</h1>
+        <p>
+            Controlled break-glass access for
+            critical operational incidents.
+        </p>
+    </div>
+
+    <div class="emergency-banner">
+        <strong>Emergency Access Protocol</strong>
+        <p>
+            Use this mechanism only during critical incidents.
+            All emergency grants are time-limited, recorded
+            and subject to mandatory post-incident review.
+        </p>
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <p>Active Emergency Grants</p>
+            <h2 id="emergency-active-count">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Pending Reviews</p>
+            <h2 id="emergency-pending-count"
+                class="warning-text">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Completed Reviews</p>
+            <h2 id="emergency-reviewed-count">0</h2>
+        </article>
+
+    </div>
+
+    <!-- Emergency request form -->
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Activate Emergency Access</h2>
+            <p>
+                Available only to designated
+                incident responders.
+            </p>
+        </div>
+
+        <form id="emergency-form">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="emergency-employee">
+                        Authorised responder
+                    </label>
+
+                    <select id="emergency-employee"
+                            required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-incident">
+                        Incident reference
+                    </label>
+
+                    <input id="emergency-incident"
+                           type="text"
+                           placeholder="INC-2026-001"
+                           maxlength="50"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-database">
+                        Database
+                    </label>
+
+                    <select id="emergency-database"
+                            required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-object">
+                        Database object
+                    </label>
+
+                    <select id="emergency-object"
+                            required></select>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-permission">
+                        Required permission
+                    </label>
+
+                    <select id="emergency-permission"
+                            required>
+
+                        <option value="SELECT">
+                            SELECT — Read
+                        </option>
+
+                        <option value="UPDATE">
+                            UPDATE — Modify
+                        </option>
+
+                        <option value="INSERT">
+                            INSERT — Add
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="emergency-duration">
+                        Emergency duration
+                    </label>
+
+                    <select id="emergency-duration"
+                            required>
+
+                        <option value="1">
+                            1 minute — Demo
+                        </option>
+
+                        <option value="5">
+                            5 minutes
+                        </option>
+
+                        <option value="15" selected>
+                            15 minutes
+                        </option>
+
+                        <option value="30">
+                            30 minutes — Maximum
+                        </option>
+
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group reason-group">
+
+                <label for="emergency-reason">
+                    Incident justification
+                </label>
+
+                <textarea
+                    id="emergency-reason"
+                    rows="4"
+                    minlength="20"
+                    maxlength="500"
+                    placeholder="Explain the incident and why immediate access is required..."
+                    required></textarea>
+
+            </div>
+
+            <label class="emergency-acknowledgement">
+
+                <input id="emergency-confirmation"
+                       type="checkbox"
+                       required>
+
+                <span>
+                    I confirm that this is an emergency
+                    and that the requested permission
+                    is necessary for incident response.
+                </span>
+
+            </label>
+
+            <button class="emergency-button" type="submit">
+                Activate Emergency Access
+            </button>
+
+            <p id="emergency-feedback"
+               class="feedback-message"
+               role="status"></p>
+
+        </form>
+
+    </article>
+
+    <!-- Active emergency access -->
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Active Emergency Access</h2>
+            <p>Current short-lived emergency grants.</p>
+        </div>
+
+        <div id="emergency-active-list"></div>
+
+    </article>
+
+    <!-- Administrator notification records -->
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Administrator Notifications</h2>
+            <p>
+                Simulated emergency activation alerts
+                addressed to Meera.
+            </p>
+        </div>
+
+        <div id="emergency-notifications"></div>
+
+    </article>
+
+    <!-- Post-incident review -->
+
+    <article class="panel workflow-panel">
+
+        <div class="panel-heading">
+            <h2>Post-Incident Review</h2>
+            <p>
+                Meera must review expired emergency grants
+                and record the outcome.
+            </p>
+        </div>
+
+        <div id="emergency-review-list"></div>
+
+    </article>
+
+    <!-- Emergency history -->
+
+    <article class="panel">
+
+        <div class="panel-heading">
+            <h2>Emergency Access History</h2>
+            <p>Historical emergency access records.</p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Incident</th>
+                        <th>Responder</th>
+                        <th>Database</th>
+                        <th>Permission</th>
+                        <th>Access Status</th>
+                        <th>Review Status</th>
+                        <th>Outcome</th>
+                    </tr>
+                </thead>
+
+                <tbody id="emergency-history"></tbody>
+
+            </table>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+        <footer class="main-footer">
+            AccessGuard · Interactive Prototype · Simulated Data
+        </footer>
+
+    </main>
+
+   <div id="toast-container"
+     aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="workflow.js"></script>
+<script src="governance.js"></script>
+<script src="emergency.js"></script>
+</body>
+
+</html>
